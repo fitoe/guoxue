@@ -1,0 +1,8 @@
+{
+  "name": "guanlan-reader-staging",
+  "main": "filelib/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "r2_buckets": [{"binding":"LIBRARY","bucket_name":"guanlan-library-staging"}]
+}

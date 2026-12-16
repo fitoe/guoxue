@@ -27,3 +27,5 @@
 **/.wrangler/
 **/*.pem
 **/*.key
+!/wrangler.r2.jsonc
+!/package-lock.json

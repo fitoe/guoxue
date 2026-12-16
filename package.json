@@ -2,12 +2,20 @@
   "name": "guanlan-guoxue",
   "private": true,
   "license": "MIT",
-  "engines": {"node": ">=22"},
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "node filelib/build.cjs",
     "test": "node --test filelib/test.cjs",
     "start": "node filelib/serve.cjs",
     "pack:site": "node filelib/build.cjs --site",
-    "build:production": "node build.cjs"
+    "build:production": "node build.cjs",
+    "r2:sync": "node filelib/publish.cjs",
+    "r2:dev": "wrangler dev --local --ip 127.0.0.1 --port 4382 -c wrangler.r2.jsonc",
+    "r2:check": "wrangler deploy --dry-run -c wrangler.r2.jsonc"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
   }
 }
