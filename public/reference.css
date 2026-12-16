@@ -1,0 +1,58 @@
+.reference,.toolIndex{margin:32px auto 64px}
+.refHead,.glyphLead,.kin,.kinLinks button,.tones,.examples{display:flex;align-items:center;gap:18px}
+.refHead{justify-content:space-between;border-bottom:3px double #849d99;padding-bottom:16px;margin-bottom:24px}
+.refHead h1,.toolIndex h1{font:36px var(--kai);letter-spacing:.08em;margin:0}
+.refHead a{color:#275a54}.refHead a:after{content:' ↗'}
+.reference .lab{max-width:none}
+.reference .lab h3,.reference #lookup h3{font:23px var(--kai);margin:16px 0}
+.reference .finder{width:100%;max-width:100%}
+.reference select,.reference #lookup select{font-size:16px;padding:9px 13px;border:1px solid var(--rule);color:var(--ink)}
+.lex #lookup{max-width:920px;margin:auto}
+.lex #panel{max-width:920px}
+.examples{flex-wrap:wrap;margin-bottom:16px}
+.examples button,.lex .lab .controls a{font:21px var(--kai);color:#395b5b}
+.glyphLead{flex-wrap:wrap;border-block:1px solid var(--rule);padding:22px 0}
+.glyphLead strong{font:76px/120px var(--kai);width:120px;text-align:center;border:1px solid #cfaba2;background:linear-gradient(90deg,transparent 49.5%,#ecdad7 50%,transparent 50.5%),linear-gradient(transparent 49.5%,#ecdad7 50%,transparent 50.5%)}
+.glyphLead a{order:3;color:#88372d}
+.glyphLead .glyphs{flex:1;min-width:220px}
+.reference details{padding:14px 0;border-bottom:1px solid var(--rule);margin:0}
+.reference summary{font:20px var(--kai);color:#8e3b30}
+.reference details p,#lookup p{font:18px/2 var(--serif)}
+.prosody #panel,.convert #panel{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px 5%}
+.prosody #panel>select{grid-column:1/-1;justify-self:start}
+.prosody textarea{font:20px/1.9 var(--kai);min-height:125px}
+.prosody textarea+button{background:#214647;color:white;padding:8px 18px}
+.tones{flex-wrap:wrap;gap:8px;padding:13px 0;border-bottom:1px solid var(--rule)}
+.tones button{display:grid;justify-items:center;font:25px var(--kai);padding:2px 4px}
+.tones small{font:15px system-ui;margin-top:6px}
+.tones [data-tone=平] small{color:#23695e}
+.tones [data-tone=仄] small{color:#aa4334}
+.tones button:hover small,.comparison button:hover small{color:white}
+.tones em{margin-left:auto;font:15px var(--serif)}
+.comparison{display:grid;grid-template-columns:1fr 1fr}
+.comparison button{padding:20px 6px;border-bottom:1px solid var(--rule)}
+.comparison strong{display:block;font:22px var(--kai);margin-top:6px;overflow-wrap:anywhere}
+.comparison [aria-pressed=true]{background:#e5efed}
+.kin{padding:24px 0;gap:38px}
+.kinCenter{padding:24px 18px;border-block:3px double #416965;text-align:center;min-width:145px}
+.kinCenter h3{font:32px var(--kai)!important;margin:0 0 12px!important}
+.kinLinks{flex:1}
+.kinLinks button{padding:13px 12px;width:100%;border-bottom:1px solid var(--rule);justify-content:space-between}
+.kinLinks strong{font:22px var(--kai)}
+.kinLinks button:hover small{color:white}
+.dynLegend button{padding:4px 7px;border-bottom:2px solid transparent}
+.dynLegend button[aria-pressed=true]{border-color:currentColor;background:white}
+.toolIndex .atlas a{border:none;border-bottom:1px solid var(--rule);padding:16px 0;background:none}
+.toolIndex .atlas b{font:23px var(--kai)}
+@media(max-width:760px){
+.reference,.toolIndex{margin-top:18px}
+.refHead h1,.toolIndex h1{font-size:28px}
+.prosody #panel,.convert #panel{display:block}
+.reference #panel>div+div{margin-top:32px}
+.glyphLead{gap:14px}.glyphLead .glyphs{order:4;flex-basis:100%}
+.kin{gap:12px}.kinCenter{min-width:98px;padding:16px 6px}
+.kinLinks button{gap:4px;padding:12px 2px}
+.kinLinks strong{font-size:18px}
+.tones{gap:4px}.tones em{width:100%}
+.reference .controls input{min-width:62px}
+}

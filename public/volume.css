@@ -1,0 +1,89 @@
+nav form{position:relative}
+.suggestions{position:absolute;right:0;top:100%;width:min(380px,91vw);background:white;box-shadow:0 12px 32px #16252122;border:1px solid var(--rule);padding:6px 14px;z-index:20;color:var(--ink)}
+.suggestions a,.suggestions button{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e6ebeb;width:100%;padding:10px 6px;gap:12px;font:17px var(--kai)}
+.suggestions span,.suggestions small,.suggestions button{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.suggestions small{font:13px system-ui;color:#546d69;flex:none;max-width:36%;white-space:nowrap}
+.suggestions .chosen,.suggestions a:hover,.suggestions button:hover,.toc a:hover,.chapterPanel a:hover{background:#eef5f3}
+#results{max-width:940px;margin:36px auto}
+#results h2{overflow-wrap:anywhere}
+.resultTabs{display:flex;gap:12px 24px;flex-wrap:wrap;border-bottom:1px solid var(--rule);margin:20px 0 0}
+.resultTabs button{padding:8px 0}
+.resultTabs [aria-pressed=true]{color:var(--red);border-bottom:2px solid}
+.matches .row{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+.matches+.matches{margin-top:10px}
+.matches span,#hits span{font:19px/1.6 var(--kai)}
+.matches mark,#hits mark{background:#f6e7df;color:#912f20}
+#results>button{margin:22px auto;display:block;color:#21504b}
+.contentsBook{max-width:1080px;margin:36px auto}
+.bookhead,.bookline,.toc a,.chapterPanel>div:first-child{display:flex;align-items:center;gap:20px}
+.bookhead{gap:36px;padding-bottom:28px;border-bottom:3px double #849b98}
+.bookhead h1,.archiveTitle{font:36px/1.5 var(--kai);margin:6px 0;letter-spacing:.07em}
+.bookhead p{margin:4px 0 16px;color:#52625f}
+.binding{position:relative;width:136px;height:186px;flex:none;background:repeating-linear-gradient(93deg,#ffffff0a 0 1px,transparent 1px 3px),#213f50;border-left:10px double #c6d1d1;box-shadow:2px 2px white,3px 3px #809293}
+.binding span{position:absolute;top:12px;right:14px;background:#fafbf7;writing-mode:vertical-rl;font:19px var(--kai);padding:7px 4px;border:3px double #34484b}
+.start,.resumeBook{display:inline-block;color:#20534e;font-size:15px;margin-right:20px}
+.resumeBook,.toc .latest,.chapterPanel [aria-current]{color:var(--red)}
+.bookline{justify-content:space-between;margin:14px 0}
+.bookline h2{font:25px var(--kai);flex:none}
+.bookline #within{margin:0;width:min(370px,75%)}
+.toc a{border-bottom:1px solid var(--rule);padding:15px 0;font:19px/1.55 var(--kai);gap:12px}
+.toc small{font:14px Georgia;color:#647873;min-width:26px}
+.toc em{margin-left:auto;font:14px var(--serif);color:#5a6968}
+.chapterPanel{width:min(480px,96vw);margin:0 0 0 auto;max-height:100dvh;height:100dvh;padding:0 22px;border:0;color:var(--ink);overscroll-behavior:contain}
+.chapterPanel::backdrop{background:#0e22265c}
+.chapterPanel>div:first-child{position:sticky;top:0;background:white;justify-content:space-between;padding:22px 0;border-bottom:2px solid #2a5552}
+.chapterPanel input{font-size:16px}
+.chapterPanel a{display:block;font:18px/1.55 var(--kai);padding:13px 0;border-bottom:1px solid var(--rule)}
+body:has(dialog[open]){overflow:hidden}
+.reading .readerBar .browse{color:var(--red)}
+@media(max-width:760px){
+.suggestions{left:0;width:100%}
+.bookhead{gap:18px}.bookhead h1{font-size:26px}
+.binding{width:90px;height:138px}.binding span{font-size:14px;right:8px;top:6px}
+.matches .row{grid-template-columns:minmax(0,1fr)}
+.toc a{font-size:17px}.toc em{max-width:30%;flex:none}
+.bookline #within{gap:6px;font-size:14px;padding:8px}
+.readerBar{gap:8px 12px}
+}
+@media(max-width:580px){
+.reading .readerBar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;justify-items:center}
+.reading .readerBar select{max-width:70px}
+}
+.readTrack{position:fixed;top:0;left:0;height:3px;background:#9f392d;z-index:12;pointer-events:none}
+.readJump{position:fixed;bottom:26px;right:16px;padding:8px 14px;background:#163c3c;color:white;font-size:14px;box-shadow:0 2px 10px #122b2933;z-index:4}
+@media(max-width:1050px){.readJump{bottom:10px;right:8px;padding:5px 10px}}
+.catalogue{margin:34px auto;max-width:1100px}
+.folioTitle,.turn,.turn>div,.folioList a{display:flex;align-items:center;gap:16px}
+.folioTitle,.turn{justify-content:space-between}
+.folioTitle{border-bottom:3px double #899f9d;padding-bottom:20px;color:#526763;font-size:15px}
+.folioTitle h1{font:36px/1.5 var(--kai);margin:10px 0;color:var(--ink)}
+.folioTitle .resumeBook{margin-left:18px}
+.locate{width:156px}
+.turn{padding:22px 0}
+.turn b{color:var(--red);border-bottom:2px solid}
+.folioList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 4%}
+.folioList a{padding:12px 0;border-bottom:1px solid var(--rule);font:19px/1.6 var(--kai)}
+.folioList small{font:14px Georgia;color:#687b7b;min-width:36px}
+.folioList em{margin-left:auto;max-width:35%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:14px var(--serif)}
+.folioList a:hover,.folioList .located{background:#e6efed}
+@media(max-width:760px){
+.folioList{display:block}.folioTitle{align-items:start;flex-direction:column}
+.folioTitle h1{font-size:28px}.folioList a{font-size:17px;gap:8px}
+.turn,.turn>div{gap:8px;font-size:14px;flex-wrap:wrap}
+}
+.chronology .gazRow>div{display:block}
+.chronology .gazRow p{font:18px/1.9 var(--serif);margin:8px 0}
+.chronology .gazRow>h2{flex-basis:120px}
+.story .echo p{font:20px/1.9 var(--serif)}
+.story .echo mark{color:#922e20;background:#f5e8df}
+.wordTools{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;background:#153939;color:white;padding:14px 18px;z-index:15;width:max-content;max-width:95vw;box-shadow:0 3px 12px #193c3933}
+.wordTools[hidden]{display:none}
+.wordTools a,.wordTools button{color:white}
+.wordTools span{color:#efd4b5}
+@media(max-width:580px){.reading .readerBar{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#findText{width:min(100%,460px);margin:20px 0;padding:8px 12px;border:1px solid var(--rule)}
+#passages a{display:block;border-bottom:1px solid var(--rule);padding:12px 0}
+#passages p{font:19px/1.8 var(--kai);margin:4px 0}
+#passages mark{color:var(--red);background:#f7ebe4}
+#passages:not(:empty)~.folioList,#passages:not(:empty)~.turn{display:none}
+.jumpTarget{box-shadow:inset 3px 0 #a63328;padding-left:12px}

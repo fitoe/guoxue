@@ -1,0 +1,59 @@
+.studio{margin:32px auto 68px}
+.studio [hidden]{display:none!important}
+.studioTitle,.shelfTabs,.viewer>div:first-child{display:flex;align-items:center;gap:24px}
+.studioTitle{justify-content:space-between;padding-bottom:16px;border-bottom:3px double #74918c;margin-bottom:24px}
+.studioTitle h1{font:36px var(--kai);letter-spacing:.08em;margin:0}
+.studioTitle a{font:17px var(--kai)}
+.studioTitle a:after{content:' ↗'}
+.studio .lab{max-width:none}
+.prints{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.prints button{display:flex;align-items:center;gap:14px;color:#ccdbda;padding:0 0 12px;border-bottom:2px solid #395256;font:18px var(--kai)}
+.prints button[aria-pressed=true]{border-color:#e4ab7f;color:white}
+.prints img{width:40%;height:60px;object-fit:cover}
+.arts figure{max-width:none;margin:20px 0}
+.arts figure img{height:52vh}
+.arts figcaption b{font:24px var(--kai)}
+.viewer{background:#101c1f;color:white;border:none;width:100vw;height:100dvh;max-width:none;max-height:none;padding:0}
+.viewer>div:first-child{height:58px;justify-content:center}
+.viewer button{color:white}
+.viewport{height:calc(100dvh - 58px);overflow:auto;cursor:grab}
+.viewport img{display:block;max-width:none;object-fit:contain}
+.season{background:linear-gradient(90deg,#0d2c32f2,#143b4055),url(/mist.webp) center 59%/cover;color:white;padding:34px 5%;margin-bottom:22px}
+.season strong,.season span{font:36px var(--kai);margin-right:28px}
+.season span{font-size:24px}
+.season small{display:block;color:white;margin-top:14px}
+.festivals,.culture #panel,.lesson,.posterLayout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5%}
+.festivals .note,.clippings .note{background:none;border:none;border-bottom:1px solid var(--rule);margin:0;padding:20px 0}
+.festivals .note h3{font:22px var(--kai);color:#863e2d}
+.festivals p,.clippings p{font:18px/1.9 var(--serif)}
+.culture #panel small{grid-column:1/-1}
+.culture details{margin:0;padding:14px 0;border-bottom:1px solid var(--rule)}
+.culture summary{font:18px/1.8 var(--kai)}
+.present summary{color:var(--red)}
+.study #panel>.controls{justify-content:center}
+.lesson{padding:24px 0;border-block:1px solid var(--rule)}
+.studio .lab h3{font:26px var(--kai);margin:0 0 14px}
+.memorize{text-align:center}
+.recite{margin:18px 0;max-height:46vh;overflow:auto}
+.recite button{margin:auto;font:23px/1.85 var(--kai)}
+.memorize .controls{justify-content:center;gap:8px}
+.dictate textarea{min-height:210px;line-height:2.1;font:19px/40px var(--kai);background:repeating-linear-gradient(white 0 39px,#dce7e6 39px 40px);padding:0 12px}
+.dictate>button{background:#224344;color:white;padding:8px 20px}
+.shelfTabs{margin-bottom:26px;border-bottom:1px solid var(--rule)}
+.shelfTabs button{font:20px var(--kai);padding:8px 0 14px}
+.shelfTabs button[aria-pressed=true]{color:var(--red);border-bottom:2px solid}
+.posterLayout canvas{margin:0 auto}
+.posterLayout textarea{height:200px;font:20px/2 var(--kai)}
+.posterLayout .controls{margin:16px 0}
+.clippings,.myBooks{max-width:900px;margin:auto}
+@media(max-width:760px){
+.studio{margin-top:18px}.studioTitle h1{font-size:27px}.studioTitle a{font-size:14px}
+.prints{gap:6px}.prints button{flex-direction:column;font-size:13px;gap:6px}.prints img{width:100%;height:44px}
+.arts figure img{height:38vh}.arts figcaption b{display:block;font-size:20px}
+.festivals,.culture #panel,.lesson,.posterLayout{display:block}
+.season strong{font-size:26px;margin-right:12px}.season span{font-size:18px}
+.study select{flex:1}.study select:nth-child(3){flex-basis:100%}
+.dictate,.posterLayout canvas{margin-top:26px}
+.shelfTabs{justify-content:space-between;gap:4px}.shelfTabs button{font-size:17px}
+.memorize .controls button{font-size:14px;padding:8px}
+}

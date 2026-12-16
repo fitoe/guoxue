@@ -1,0 +1,54 @@
+.fast,.chips,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+.fast{border-bottom:1px solid var(--rule);justify-content:space-between;padding:0 0 15px;margin:-8px 0 24px;color:#76503c;font-size:15px}
+.atlas{display:grid;grid-template-columns:repeat(4,1fr);gap:0 26px}
+.atlas a{padding:22px 0;border-bottom:1px solid var(--rule)}
+.atlas b,.lab h3,#quotes h3{font:600 21px/1.65 var(--serif)}
+.atlas small,.chips small,.gloss small{display:block}
+.lab,#lookup,#bio,#quotes,.controls{margin:18px 0}
+.lab:empty{display:none}
+.lab h3{margin:26px 0 10px}
+.lab p,#lookup p,#bio p,figcaption p,.gloss p{line-height:1.95;white-space:pre-line;overflow-wrap:anywhere}
+.lab a:not(.row),.controls a,.note p a,figcaption a,.lab summary:hover{color:var(--red)}
+.lab input,.controls input,textarea,.controls select,.lab select,#lookup select,.lab>select{background:#fffdf9;border:1px solid var(--rule);padding:9px 13px;min-width:0;max-width:100%;font:16px/1.65 system-ui;color:var(--ink)}
+.controls input{flex:1;min-width:95px}.controls button,.lab>button,.finder button{background:#324940;color:white;padding:7px 16px;font-size:15px}
+.controls button:hover,.lab button:hover,.chosen,.finder button:hover{background:var(--red)!important;color:#fff!important}
+.chosen em{color:white}
+.finder{width:min(100%,630px);margin:17px 0;border:1px solid var(--rule);background:#fff;padding:5px 5px 5px 15px}
+.finder input{border:0;background:white}
+textarea{display:block;width:100%;min-height:125px;resize:vertical;margin:12px 0}
+.lab{max-width:940px;margin:24px auto}.lab p{margin:12px 0}
+.lab .controls h3,#quotes h3{margin:0}
+.chips{padding:15px 0;gap:10px}
+.chips a{background:#f1ede3;padding:8px 15px;min-width:76px}
+.chips a:hover{background:#eadbc8}
+summary{cursor:pointer;color:#82402c}
+details{padding:13px 0;border-bottom:1px solid var(--rule)}
+.gloss b{display:block;margin-top:15px}.gloss summary{font-weight:bold}
+figure{max-width:960px;margin:24px auto 50px}
+figure img{display:block;max-height:610px;width:100%;object-fit:contain;background:#e8e1d4;cursor:zoom-in}
+figcaption{padding:16px 0}
+.chart{position:relative;aspect-ratio:2;background:linear-gradient(90deg,#cbbea440 1px,transparent 1px),linear-gradient(#cbbea440 1px,transparent 1px),#f4efe1;background-size:10% 20%;border:1px solid var(--rule);margin:22px auto}
+.chart svg{width:100%}.chart button{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;background:#f8f3e5;border:1px solid var(--red);padding:4px 12px;color:var(--red)}
+.vertical{writing-mode:vertical-rl;height:66vh;max-width:100%;overflow:auto;text-align:start}
+rt{font:normal .54em system-ui;color:#8a402c}
+ruby{ruby-align:center;margin:0 .07em;line-height:2.5}
+.recite button{display:block;font:21px/2 var(--serif);padding:4px 12px}
+canvas{display:block;width:min(420px,100%);height:auto;margin:22px auto}
+article>.controls{justify-content:center}
+article>.controls button{padding:5px 13px;border-radius:0;background:transparent;border:1px solid var(--rule);color:var(--ink)}
+@media(max-width:960px){.atlas{grid-template-columns:1fr 1fr}.fast{justify-content:start}}
+@media(max-width:760px){
+ .fast{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;font-size:14px}
+ .atlas{gap:0 16px}.atlas b{font-size:18px}.atlas small{font-size:13px}
+ .controls{gap:8px}.controls button{padding:7px 11px}.chart button{font-size:13px;padding:2px 5px}
+ .controls select{max-width:100%}figure{margin:16px 0 26px}
+ .chart{margin:26px 0}.lab h3{font-size:19px}.lab p{word-break:break-word}
+}
+
+.glyphs div{display:grid;text-align:center;gap:4px}.glyphs img{background:#eee9db;padding:6px}
+@media(max-width:760px){.glyphs{gap:10px}.glyphs img{width:60px;height:60px}}
+
+#results>button{color:var(--red);padding:12px 0}
+.lab .row span{overflow-wrap:anywhere}
+.chart{overflow:hidden}.chart button{font-size:14px}
+.dynmap{width:min(100%,800px);margin:12px 0}#historyMap{max-width:800px;margin:auto}

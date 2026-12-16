@@ -1,0 +1,67 @@
+.hall{margin:36px auto 80px}
+.hall [hidden]{display:none!important}
+.rubric,.motifs>div,.register a{display:flex;justify-content:space-between;align-items:center}
+.rubric{border-bottom:3px double #587470;margin-bottom:26px;padding-bottom:15px}
+.rubric h1{font:38px/1.3 var(--kai);letter-spacing:.12em;margin:0}
+.rubric a,.hall section a,#bio a{font-size:15px;color:#32615a}
+.hall section{margin:40px 0 10px;border-bottom:1px solid #a8b9b6;padding-bottom:10px}
+.hall h2{font:25px var(--kai);letter-spacing:.08em}
+.stacks{display:grid;grid-template-columns:165px 1fr;gap:48px}
+.rail{display:grid;position:sticky;top:24px;align-self:start;border-right:1px solid var(--rule)}
+.rail button{font:19px var(--kai);border:0;background:white;padding:14px;text-align:left}
+.rail button[aria-pressed=true]{background:#224442;color:white}
+#titles{width:min(48%,300px);padding:9px 12px;border:1px solid #adbdbb;background:white;font-size:16px}
+.division:not([hidden]):first-child section,.division section{margin-top:0}
+.division{margin-bottom:44px}
+.register,.couplets,.pen,.history .shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.register a,.couplets a,.history .shelf a{font:19px/1.6 var(--kai);padding:14px 0;border:0;border-bottom:1px solid #e1e8e6;background:none;gap:10px}
+.register small,.history .shelf small,.couplets small{font:14px/1.6 system-ui;color:#617575;white-space:nowrap}
+.pen{grid-template-columns:repeat(7,1fr);font:20px/2.4 var(--kai)}
+.poemLead,.portrait,.mapGrid{display:grid;grid-template-columns:1fr 1fr;gap:4%}
+.poemLead>a{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:42px;background:linear-gradient(90deg,#fafcfb 2%,#fff0 96%),url(/summer.webp) center/cover;color:#132b2c}
+.poemLead strong{font:clamp(27px,3vw,40px)/1.8 var(--kai);margin:22px 0}
+.poemLead small,.poemLead span{font:16px var(--serif);color:#344946}
+.motifs>div{display:grid;grid-template-columns:1.25fr repeat(5,1fr);border-bottom:1px solid var(--rule);font:18px/2.6 var(--kai)}
+.motifs b{color:var(--red);font-weight:400}
+.couplets a{font-size:22px}
+.couplets small{display:block;white-space:normal;margin-top:6px}
+.portrait{grid-template-columns:38% 1fr}
+.portrait>a{background:url(/geese.webp) center/cover;min-height:310px}
+#bio p,.history .note p{font:19px/2 var(--serif);text-align:justify}
+#bio p{max-height:15em;overflow:auto;padding-right:12px}
+#bio h3,#dynBooks strong{font:34px var(--kai);margin:18px 0;display:block}
+.mapGrid{grid-template-columns:minmax(0,3fr) 1fr;background:#edf2f2;gap:0}
+#historyMap{padding:22px;width:100%;max-width:none}
+#historyMap .dynmap{display:block;margin:auto;width:100%}
+#dynBooks{background:#1b383d;color:white;padding:14%}
+#dynBooks strong{font-size:46px;letter-spacing:.16em;margin:8px 0 40px}
+#dynBooks .shelf{display:block}
+#dynBooks a,#dynBooks small{color:#e4eeeb;display:block}
+#dynBooks h3{font:20px var(--kai);color:#bfd6d3}
+.history .note{border:0;border-left:2px solid #93614c;background:none;padding:0 20px;margin-top:36px}
+@media(max-width:950px){
+.stacks{grid-template-columns:115px 1fr;gap:20px}
+.register,.couplets,.history .shelf{grid-template-columns:repeat(2,minmax(0,1fr))}
+.motifs>div{font-size:16px}.pen{grid-template-columns:repeat(5,1fr)}
+}
+@media(max-width:750px){
+.hall{margin-top:20px}.rubric h1{font-size:28px}
+.stacks,.mapGrid,.portrait,.poemLead{display:block}
+.poemLead>a{padding:24px}.poemLead strong{margin:12px 0}
+.rail{position:static;grid-template-columns:repeat(4,1fr);border:none;margin-bottom:26px}
+.rail button{text-align:center;padding:9px 0;font-size:16px}
+.register,.couplets,.history .shelf{grid-template-columns:1fr}
+.register a,.couplets a,.history .shelf a{padding:11px 0}
+.pen{grid-template-columns:repeat(4,1fr);font-size:17px}
+.portrait>a{display:block;min-height:180px;margin-bottom:20px}
+#bio p{max-height:none;padding:0}
+#dynBooks,#historyMap{padding:16px}
+#dynBooks strong,#dynBooks small{display:inline;font-size:20px;margin-left:8px}
+#dynBooks h3{display:none}
+#dynBooks .shelf{display:flex;flex-wrap:wrap;gap:15px;margin:0}
+#dynBooks .shelf small{display:none}
+.motifs{margin-top:18px}.motifs>div{font-size:15px}
+}
+#titles{flex:none;min-width:0;max-width:48%}
+#bio p{max-height:16em;scrollbar-width:thin;margin-bottom:14px}
+@media(max-width:750px){#bio p{max-height:none}}

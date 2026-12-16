@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>观澜书院</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="edition.css">
+<style>
+nav,main{max-width:900px}nav{justify-content:space-between}
+#catalog{display:flex;flex-wrap:wrap;gap:18px}
+#catalog a{font:20px var(--kai);padding:10px 0;border-bottom:2px solid transparent}
+#catalog [aria-current]{color:var(--red);border-color:currentColor}
+#pages{margin:18px auto;display:flex;justify-content:space-between;align-items:center}
+#text{font-family:var(--kai);white-space:pre-line;text-align:center;margin:40px auto;font-size:clamp(18px,4.7vw,25px);line-height:2.2}
+#text.long{text-align:justify;overflow-wrap:anywhere}#author{text-align:center;color:#526763}
+</style>
+<header><nav><a class="logo" href="./">观澜书院<img alt="" src="印.svg"></a><span>诗文选读</span></nav></header>
+<main><div id="catalog"></div><article><section id="pages"></section><h1></h1><div id="author"></div><div id="text"></div></article></main>
+<script defer src="reader.js"></script>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "guanlan-guoxue",
+  "private": true,
+  "license": "MIT",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node filelib/build.cjs",
+    "test": "node --test filelib/test.cjs",
+    "start": "node filelib/serve.cjs",
+    "pack:site": "node filelib/build.cjs --site",
+    "build:production": "node build.cjs"
+  }
+}
